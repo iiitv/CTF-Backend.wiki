@@ -29,4 +29,5 @@ The Question model is made for storing the questions, which have been created fo
 | points | Number | Points associated with the question |
 | answer | String | Answer of the question |
 | link | String | External Link to a website (optional) |
+| category | String | The Category of the question |
 
