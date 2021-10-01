@@ -1,5 +1,3 @@
-# Home
-
 # CTF-backend
 Backend for the CTF portal of IIITV
 
