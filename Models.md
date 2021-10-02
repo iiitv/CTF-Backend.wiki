@@ -17,7 +17,7 @@ The User model is for the participants taking part in the CTF and admins maintai
 | lastSubmit | Date | Timestamp of last submit, used for cooldown |
 | lastSuccess | Date | Timestamp of last correct answer |
 | verificationStatus | String | User's email has been verified or not |
-| verificationCode | String | Verification code send with email |
+| verificationCode | String | Verification code sent with email |
  
 ## Question Model
 
